@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Stylized high-tech scientific display frame border -->
+    <path
+        android:pathData="M32,24 L76,24 C80.4,24 84,27.6 84,32 L84,76 C84,80.4 80.4,84 76,84 L32,84 C27.6,84 24,80.4 24,76 L24,32 C24,27.6 27.6,24 32,24 Z"
+        android:strokeWidth="2.5"
+        android:strokeColor="#00FFCC"
+        android:fillColor="#0D000000" />
+
+    <!-- Glow/Shadow behind the math symbol -->
+    <path
+        android:pathData="M38,42 L70,42 M46,42 L46,66 C46,69 44,71 41,71 M62,42 L62,66 C62,69 64,71 67,71"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeColor="#1F00FFCC"
+        android:fillColor="#00000000" />
+
+    <!-- Stylized Mathematical Pi (π) Symbol at the center in white -->
+    <path
+        android:pathData="M38,42 L70,42 M46,42 L46,65 C46,68 44,70 41,70 M62,42 L62,65 C62,68 64,70 67,70"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000" />
+
+    <!-- Corner tech brackets to add high-fidelity sci-fi weight -->
+    <path
+        android:pathData="M20,32 L20,20 L32,20"
+        android:strokeWidth="1.5"
+        android:strokeColor="#00FFCC"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M88,32 L88,20 L76,20"
+        android:strokeWidth="1.5"
+        android:strokeColor="#00FFCC"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M20,76 L20,88 L32,88"
+        android:strokeWidth="1.5"
+        android:strokeColor="#00FFCC"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M88,76 L88,88 L76,88"
+        android:strokeWidth="1.5"
+        android:strokeColor="#00FFCC"
+        android:fillColor="#00000000" />
+</vector>

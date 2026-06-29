@@ -1,0 +1,8 @@
+{
+  "name": "Remix: AI Scientific Calculator",
+  "description": "An advanced scientific calculator featuring complex function support, comprehensive calculation history, and integrated Gemini AI math assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
